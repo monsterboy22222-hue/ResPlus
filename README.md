@@ -20,8 +20,8 @@ ResPlus gives your players simple, safe land claims. They select two corners wit
 
 ## Download
 
-- Modrinth: https://modrinth.com/plugin/YOUR-SLUG
-- Support and questions: https://discord.gg/YOUR_INVITE_CODE
+- PaperMC: https://hangar.papermc.io/Cisso/ResPlus
+- Discord: https://discord.com/invite/WMAPkNd6tk
 
 ## Features
 
