@@ -140,7 +140,8 @@ storage:
 3. Edit `plugins/ResPlus/config.yml` and run `/res reload`
 
 ## Screenshots
-
+<img width="340" height="145" alt="Snímka obrazovky 2026-12-03 231335" src="https://github.com/user-attachments/assets/fbfc6513-2c39-49dc-98d8-ce65cd13752a" />
+<img width="661" height="242" alt="Snímka obrazovky 2026-12-03 231157" src="https://github.com/user-attachments/assets/31c4f47a-2c02-43aa-87a6-865c553eeb93" />
 <!-- Upload your screenshots to the images folder and uncomment these lines:
 ![Residence GUI](images/gui.png)
 ![Flags](images/flags.png)
